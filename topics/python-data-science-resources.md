@@ -21,7 +21,7 @@
 | [PyPI](https://pypi.org) | Python 包索引。核心提供开发文档、代码协作、技术标准或工程工具。 | 开发者资源 | Python、包管理、开发 | [爱翻墙](https://ifanqiang.com/sites/pypi-org) |
 | [Maven Repository](https://mvnrepository.com) | Java Maven 依赖搜索。核心提供开发文档、代码协作、技术标准或工程工具。 | 开发者资源 | Java、Maven、依赖 | [爱翻墙](https://ifanqiang.com/sites/mvnrepository-com) |
 | [Docker Hub](https://hub.docker.com) | Docker 镜像仓库。核心提供开发文档、代码协作、技术标准或工程工具。 | 开发者资源 | Docker、容器、开发 | [爱翻墙](https://ifanqiang.com/sites/hub-docker-com) |
-| [Kubernetes Docs](https://kubernetes.io/docs) | Kubernetes 官方文档。核心提供开发文档、代码协作、技术标准或工程工具。 | 开发者资源 | Kubernetes、文档、云原生 | [爱翻墙](https://ifanqiang.com/sites/kubernetes-io-docs) |
+| [Kubernetes Docs](https://kubernetes.io/docs/home/) | Kubernetes 官方文档，提供容器编排的入门教程、集群部署、核心概念、运维任务和 API 参考。 | 开发者资源 | Kubernetes、文档、云原生 | [爱翻墙](https://ifanqiang.com/sites/kubernetes-io-docs) |
 | [React Docs](https://react.dev) | React 官方文档。核心提供开发文档、代码协作、技术标准或工程工具。 | 开发者资源 | React、前端、文档 | [爱翻墙](https://ifanqiang.com/sites/react-dev) |
 | [TypeScript Docs](https://www.typescriptlang.org/docs) | TypeScript 官方文档。核心提供开发文档、代码协作、技术标准或工程工具。 | 开发者资源 | TypeScript、文档、开发 | [爱翻墙](https://ifanqiang.com/sites/typescriptlang-org-docs) |
 | [Python Docs](https://docs.python.org) | Python 官方文档。核心提供开发文档、代码协作、技术标准或工程工具。 | 开发者资源 | Python、文档、开发 | [爱翻墙](https://ifanqiang.com/sites/docs-python-org) |

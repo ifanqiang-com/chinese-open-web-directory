@@ -10723,8 +10723,8 @@
     "id": "kubernetes-io-docs",
     "type": "site",
     "name": "Kubernetes Docs",
-    "description": "Kubernetes 官方文档。核心提供开发文档、代码协作、技术标准或工程工具。",
-    "url": "https://kubernetes.io/docs",
+    "description": "Kubernetes 官方文档，提供容器编排的入门教程、集群部署、核心概念、运维任务和 API 参考。",
+    "url": "https://kubernetes.io/docs/home/",
     "category": "developer-resources",
     "categoryName": "开发者资源",
     "tags": [
@@ -10738,7 +10738,7 @@
     "featured": false,
     "priority": 10,
     "addedAt": "2026-06-08",
-    "sourceUrl": "https://kubernetes.io/docs",
+    "sourceUrl": "https://kubernetes.io/docs/home/",
     "profilePublishedAt": null
   },
   {
@@ -11943,7 +11943,7 @@
     "type": "site",
     "name": "Erlang Docs",
     "description": "Erlang 官方文档，提供语言、OTP、标准库、工具和并发编程资料。核心提供开发文档、代码协作、技术标准、工程工具或 API 资料。",
-    "url": "https://www.erlang.org/docs",
+    "url": "https://www.erlang.org/docs.html",
     "category": "developer-resources",
     "categoryName": "开发者资源",
     "tags": [
@@ -11957,7 +11957,7 @@
     "featured": false,
     "priority": 62,
     "addedAt": "2026-06-09",
-    "sourceUrl": "https://www.erlang.org/docs",
+    "sourceUrl": "https://www.erlang.org/docs.html",
     "profilePublishedAt": null
   },
   {
@@ -13255,8 +13255,8 @@
     "id": "elastic-co-guide",
     "type": "site",
     "name": "Elastic Docs",
-    "description": "Elastic 官方指南，提供 Elasticsearch、Kibana、Logstash、安全和搜索资料。核心提供开发文档、代码协作、技术标准、工程工具或 API 资料。",
-    "url": "https://www.elastic.co/guide/",
+    "description": "Elastic 官方文档，提供当前 Elastic Stack 和 Cloud Serverless 的部署、搜索、可观测性、安全与 API 参考，并保留旧版本文档入口。",
+    "url": "https://www.elastic.co/docs",
     "category": "developer-resources",
     "categoryName": "开发者资源",
     "tags": [
@@ -13270,7 +13270,7 @@
     "featured": false,
     "priority": 114,
     "addedAt": "2026-06-09",
-    "sourceUrl": "https://www.elastic.co/guide/",
+    "sourceUrl": "https://www.elastic.co/docs",
     "profilePublishedAt": null
   },
   {
@@ -13963,6 +13963,29 @@
     "priority": 162,
     "addedAt": "2026-11-11",
     "sourceUrl": "https://github.com/tldr-pages/tldr",
+    "profilePublishedAt": null
+  },
+  {
+    "uid": "exercism-org",
+    "id": "exercism-org",
+    "type": "site",
+    "name": "Exercism",
+    "description": "免费编程练习与代码辅导平台，提供 Python、JavaScript、Rust 等语言练习、自动反馈和社区导师指导。适合希望通过实践巩固编程能力的读者；提交练习需要注册，学习资料以英文为主。",
+    "url": "https://exercism.org/",
+    "category": "developer-resources",
+    "categoryName": "开发者资源",
+    "tags": [
+      "编程练习",
+      "开源",
+      "代码辅导"
+    ],
+    "language": "en",
+    "hasApp": false,
+    "status": "active",
+    "featured": false,
+    "priority": 200,
+    "addedAt": "2026-11-30",
+    "sourceUrl": "https://exercism.org/about",
     "profilePublishedAt": null
   },
   {

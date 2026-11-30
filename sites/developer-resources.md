@@ -1,6 +1,6 @@
 # 开发者资源
 
-共 153 个网站。点击名称可直接访问官网。
+共 154 个网站。点击名称可直接访问官网。
 
 | 网站 | 详情 | 简介 | 标签 | 语言 |
 | --- | --- | --- | --- | --- |
@@ -13,7 +13,7 @@
 | [PyPI](https://pypi.org) | [详情](items/pypi-org.md) | Python 包索引。核心提供开发文档、代码协作、技术标准或工程工具。 | Python、包管理、开发 | 英文 |
 | [Maven Repository](https://mvnrepository.com) | [详情](items/mvnrepository-com.md) | Java Maven 依赖搜索。核心提供开发文档、代码协作、技术标准或工程工具。 | Java、Maven、依赖 | 英文 |
 | [Docker Hub](https://hub.docker.com) | [详情](items/hub-docker-com.md) | Docker 镜像仓库。核心提供开发文档、代码协作、技术标准或工程工具。 | Docker、容器、开发 | 英文 |
-| [Kubernetes Docs](https://kubernetes.io/docs) | [详情](items/kubernetes-io-docs.md) | Kubernetes 官方文档。核心提供开发文档、代码协作、技术标准或工程工具。 | Kubernetes、文档、云原生 | 英文 |
+| [Kubernetes Docs](https://kubernetes.io/docs/home/) | [详情](items/kubernetes-io-docs.md) | Kubernetes 官方文档，提供容器编排的入门教程、集群部署、核心概念、运维任务和 API 参考。 | Kubernetes、文档、云原生 | 英文 |
 | [React Docs](https://react.dev) | [详情](items/react-dev.md) | React 官方文档。核心提供开发文档、代码协作、技术标准或工程工具。 | React、前端、文档 | 英文 |
 | [TypeScript Docs](https://www.typescriptlang.org/docs) | [详情](items/typescriptlang-org-docs.md) | TypeScript 官方文档。核心提供开发文档、代码协作、技术标准或工程工具。 | TypeScript、文档、开发 | 英文 |
 | [Python Docs](https://docs.python.org) | [详情](items/docs-python-org.md) | Python 官方文档。核心提供开发文档、代码协作、技术标准或工程工具。 | Python、文档、开发 | 英文 |
@@ -66,7 +66,7 @@
 | [.NET Docs](https://learn.microsoft.com/en-us/dotnet/) | [详情](items/learn-microsoft-com-en-us-dotnet.md) | Microsoft .NET 文档，提供 C#、运行时、ASP.NET、桌面和云开发资料。核心提供开发文档、代码协作、技术标准、工程工具或 API 资料。 | .NET、C#、文档 | 英文 |
 | [Scala Docs](https://docs.scala-lang.org/) | [详情](items/docs-scala-lang-org.md) | Scala 官方文档，提供语言教程、集合库、工具链、Scala 3 和生态资料。核心提供开发文档、代码协作、技术标准、工程工具或 API 资料。 | Scala、语言文档、JVM | 英文 |
 | [Elixir Docs](https://elixir.hexdocs.pm/) | [详情](items/hexdocs-pm-elixir.md) | Elixir 官方 API 文档，提供语言模块、标准库、Mix、OTP 和示例资料。核心提供开发文档、代码协作、技术标准、工程工具或 API 资料。 | Elixir、语言文档、函数式 | 英文 |
-| [Erlang Docs](https://www.erlang.org/docs) | [详情](items/erlang-org-docs.md) | Erlang 官方文档，提供语言、OTP、标准库、工具和并发编程资料。核心提供开发文档、代码协作、技术标准、工程工具或 API 资料。 | Erlang、OTP、文档 | 英文 |
+| [Erlang Docs](https://www.erlang.org/docs.html) | [详情](items/erlang-org-docs.md) | Erlang 官方文档，提供语言、OTP、标准库、工具和并发编程资料。核心提供开发文档、代码协作、技术标准、工程工具或 API 资料。 | Erlang、OTP、文档 | 英文 |
 | [Haskell Docs](https://www.haskell.org/documentation/) | [详情](items/haskell-org-documentation.md) | Haskell 文档入口，提供语言教程、工具链、库、包管理和学习资料。核心提供开发文档、代码协作、技术标准、工程工具或 API 资料。 | Haskell、函数式、文档 | 英文 |
 | [OCaml Docs](https://ocaml.org/docs) | [详情](items/ocaml-org-docs.md) | OCaml 官方文档，提供语言指南、包管理、工具链和函数式编程资料。核心提供开发文档、代码协作、技术标准、工程工具或 API 资料。 | OCaml、函数式、文档 | 英文 |
 | [R Project Manuals](https://cran.r-project.org/manuals.html) | [详情](items/cran-r-project-org-manuals-html.md) | R 官方手册入口，提供语言、数据分析、扩展开发和包管理资料。核心提供开发文档、代码协作、技术标准、工程工具或 API 资料。 | R、数据分析、文档 | 英文 |
@@ -123,7 +123,7 @@
 | [Prometheus Docs](https://prometheus.io/docs/) | [详情](items/prometheus-io-docs.md) | Prometheus 官方文档，提供监控、指标、PromQL、告警和服务发现资料。核心提供开发文档、代码协作、技术标准、工程工具或 API 资料。 | 监控、指标、文档 | 英文 |
 | [Grafana Docs](https://grafana.com/docs/) | [详情](items/grafana-com-docs.md) | Grafana 官方文档，提供仪表盘、数据源、告警、Loki、Tempo 和可观测性资料。核心提供开发文档、代码协作、技术标准、工程工具或 API 资料。 | 可观测性、仪表盘、文档 | 英文 |
 | [OpenTelemetry Docs](https://opentelemetry.io/docs/) | [详情](items/opentelemetry-io-docs.md) | OpenTelemetry 官方文档，提供 traces、metrics、logs、Collector 和 SDK 资料。核心提供开发文档、代码协作、技术标准、工程工具或 API 资料。 | 可观测性、标准、文档 | 英文 |
-| [Elastic Docs](https://www.elastic.co/guide/) | [详情](items/elastic-co-guide.md) | Elastic 官方指南，提供 Elasticsearch、Kibana、Logstash、安全和搜索资料。核心提供开发文档、代码协作、技术标准、工程工具或 API 资料。 | 搜索、日志、文档 | 英文 |
+| [Elastic Docs](https://www.elastic.co/docs) | [详情](items/elastic-co-guide.md) | Elastic 官方文档，提供当前 Elastic Stack 和 Cloud Serverless 的部署、搜索、可观测性、安全与 API 参考，并保留旧版本文档入口。 | 搜索、日志、文档 | 英文 |
 | [Apache Kafka Docs](https://kafka.apache.org/documentation/) | [详情](items/kafka-apache-org-documentation.md) | Kafka 官方文档，提供事件流、Producer、Consumer、Streams、Connect 和运维资料。核心提供开发文档、代码协作、技术标准、工程工具或 API 资料。 | 消息队列、事件流、文档 | 英文 |
 | [RabbitMQ Docs](https://www.rabbitmq.com/docs) | [详情](items/rabbitmq-com-docs.md) | RabbitMQ 官方文档，提供消息队列、交换机、集群、插件和运维资料。核心提供开发文档、代码协作、技术标准、工程工具或 API 资料。 | 消息队列、AMQP、文档 | 英文 |
 | [NATS Docs](https://docs.nats.io/) | [详情](items/docs-nats-io.md) | NATS 官方文档，提供消息系统、JetStream、服务、集群和客户端资料。核心提供开发文档、代码协作、技术标准、工程工具或 API 资料。 | 消息系统、云原生、文档 | 英文 |
@@ -154,6 +154,7 @@
 | [TypeScript 入门教程](https://ts.xcatliu.com/) | [详情](items/ts-xcatliu-com.md) | 面向已有 JavaScript 基础的中文 TypeScript 入门教程，讲解类型系统、接口、泛型和声明文件，附示例与开源内容。 | TypeScript、中文教程、前端开发 | 中文 |
 | [OI Wiki](https://oi-wiki.org/) | [详情](items/oi-wiki-org.md) | 社区维护的中文算法与编程竞赛知识库，提供数据结构、动态规划、图论、计算几何和竞赛工具的讲解、示例与学习资料。 | 算法、数据结构、编程竞赛、中文资料 | 中文 |
 | [tldr pages](https://tldr.sh/) | [详情](items/tldr-sh.md) | 社区维护的命令行速查手册，用简短示例说明 Linux、macOS、Windows 等常用工具的用法，提供简体中文等多语言页面、网页阅读和命令行客户端。 | 命令行、速查手册、中文资料、开源 | 多语言 |
+| [Exercism](https://exercism.org/) | [详情](items/exercism-org.md) | 免费编程练习与代码辅导平台，提供 Python、JavaScript、Rust 等语言练习、自动反馈和社区导师指导。适合希望通过实践巩固编程能力的读者；提交练习需要注册，学习资料以英文为主。 | 编程练习、开源、代码辅导 | 英文 |
 | [Hello 算法](https://www.hello-algo.com/) | [详情](items/hello-algo-com.md) | 开源的数据结构与算法教程，提供中文图解、多种编程语言示例、在线阅读及练习，适合算法入门与复习。 | 算法、数据结构、中文、开源 | 中文 |
 | [现代 JavaScript 教程](https://zh.javascript.info/) | [详情](items/zh-javascript-info.md) | 现代 JavaScript 教程的中文版本，系统讲解语言基础、对象、异步编程、浏览器 DOM 与事件，并提供配套习题。 | JavaScript、中文、教程、前端 | 中文 |
 | [Agent QA](https://vostride.com/) | [详情](items/vostride-com.md) | 面向 Web 和移动应用的自动化质量保证工具，可用自然语言编写测试，通过 CLI 或 MCP 执行，并保留可审查的步骤、截图和结果证据。 | AI、软件测试、自动化、MCP、开发者工具 | 英文 |

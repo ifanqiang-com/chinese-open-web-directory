@@ -1,0 +1,79 @@
+[
+  {
+    "type": "site",
+    "action": "update",
+    "id": "kubernetes-io-docs",
+    "fields": {
+      "url": "https://kubernetes.io/docs/home/",
+      "source_url": "https://kubernetes.io/docs/home/",
+      "description": "Kubernetes 官方文档，提供容器编排的入门教程、集群部署、核心概念、运维任务和 API 参考。"
+    },
+    "evidence": [
+      "https://kubernetes.io/docs",
+      "https://kubernetes.io/docs/home/"
+    ],
+    "reason": "官方文档入口经永久跳转或旧文档页迁移提示核验；名称、分类、标签与入口语言仍适用。"
+  },
+  {
+    "type": "site",
+    "action": "update",
+    "id": "erlang-org-docs",
+    "fields": {
+      "url": "https://www.erlang.org/docs.html",
+      "source_url": "https://www.erlang.org/docs.html"
+    },
+    "evidence": [
+      "https://www.erlang.org/docs",
+      "https://www.erlang.org/docs.html"
+    ],
+    "reason": "官方文档入口经永久跳转或旧文档页迁移提示核验；名称、分类、标签与入口语言仍适用。"
+  },
+  {
+    "type": "site",
+    "action": "update",
+    "id": "elastic-co-guide",
+    "fields": {
+      "url": "https://www.elastic.co/docs",
+      "source_url": "https://www.elastic.co/docs",
+      "description": "Elastic 官方文档，提供当前 Elastic Stack 和 Cloud Serverless 的部署、搜索、可观测性、安全与 API 参考，并保留旧版本文档入口。"
+    },
+    "evidence": [
+      "https://www.elastic.co/guide/",
+      "https://www.elastic.co/docs"
+    ],
+    "reason": "官方文档入口经永久跳转或旧文档页迁移提示核验；名称、分类、标签与入口语言仍适用。"
+  },
+  {
+    "type": "site",
+    "action": "add",
+    "id": "exercism-org",
+    "fields": {
+      "id": "exercism-org",
+      "name": "Exercism",
+      "url": "https://exercism.org/",
+      "category": "开发者资源",
+      "description": "免费编程练习与代码辅导平台，提供 Python、JavaScript、Rust 等语言练习、自动反馈和社区导师指导。适合希望通过实践巩固编程能力的读者；提交练习需要注册，学习资料以英文为主。",
+      "tags": [
+        "编程练习",
+        "开源",
+        "代码辅导"
+      ],
+      "language": "en",
+      "has_app": false,
+      "status": "active",
+      "visible": true,
+      "featured": false,
+      "priority": 200,
+      "added_at": "2026-11-30",
+      "source_url": "https://exercism.org/about"
+    },
+    "evidence": [
+      "https://exercism.org/",
+      "https://exercism.org/about",
+      "https://exercism.org/tracks/python",
+      "https://exercism.org/docs/using/getting-started",
+      "https://github.com/exercism"
+    ],
+    "reason": "官方公开练习、组织介绍、开源组织域名与长期维护记录交叉核验；社区资助，未发现排除类别证据。"
+  }
+]
