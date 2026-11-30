@@ -1,0 +1,12 @@
+{
+  "checked": 123,
+  "statuses": {
+    "200": 116,
+    "403": 4,
+    "406": 2,
+    "451": 1
+  },
+  "dnsTlsErrors": 0,
+  "hardFailures": 0,
+  "newCrossHostRedirects": 0
+}

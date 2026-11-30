@@ -1,13 +1,13 @@
 # Erlang Docs
 
-- 官网：[https://www.erlang.org/docs](https://www.erlang.org/docs)
+- 官网：[https://www.erlang.org/docs.html](https://www.erlang.org/docs.html)
 - 爱翻墙详情：[https://ifanqiang.com/sites/erlang-org-docs](https://ifanqiang.com/sites/erlang-org-docs)
 - 分类：开发者资源
 - 标签：Erlang、OTP、文档
 - 语言：英文
 - 移动端：未标注 App
 - 收录日期：2026-06-09
-- 原始链接：[https://www.erlang.org/docs](https://www.erlang.org/docs)
+- 原始链接：[https://www.erlang.org/docs.html](https://www.erlang.org/docs.html)
 
 ## 简介
 

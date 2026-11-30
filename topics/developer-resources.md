@@ -18,6 +18,7 @@
 | [Learn Git Branching](https://learngitbranching.js.org/) | 交互式 Git 学习工具，通过可视化提交树和练习关卡讲解分支、合并、变基与远程协作；支持简体中文、繁体中文等语言，无需安装。 | 开发者资源 | Git、可视化、交互教程、中文 | [爱翻墙](https://ifanqiang.com/sites/learngitbranching-js-org) |
 | [Read the Docs](https://about.readthedocs.com/) | Read the Docs 的开发者文档入口，覆盖 文档托管、开源、开发 等技术栈、工具或标准资料。 | 开发者资源 | 文档托管、开源、开发 | [爱翻墙](https://ifanqiang.com/sites/readthedocs-org) |
 | [tldr pages](https://tldr.sh/) | 社区维护的命令行速查手册，用简短示例说明 Linux、macOS、Windows 等常用工具的用法，提供简体中文等多语言页面、网页阅读和命令行客户端。 | 开发者资源 | 命令行、速查手册、中文资料、开源 | [爱翻墙](https://ifanqiang.com/sites/tldr-sh) |
+| [Exercism](https://exercism.org/) | 免费编程练习与代码辅导平台，提供 Python、JavaScript、Rust 等语言练习、自动反馈和社区导师指导。适合希望通过实践巩固编程能力的读者；提交练习需要注册，学习资料以英文为主。 | 开发者资源 | 编程练习、开源、代码辅导 | [爱翻墙](https://ifanqiang.com/sites/exercism-org) |
 | [Hello 算法](https://www.hello-algo.com/) | 开源的数据结构与算法教程，提供中文图解、多种编程语言示例、在线阅读及练习，适合算法入门与复习。 | 开发者资源 | 算法、数据结构、中文、开源 | [爱翻墙](https://ifanqiang.com/sites/hello-algo-com) |
 
 ## 官方文档与技术资料
@@ -29,7 +30,7 @@
 | [MDN Web Docs](https://developer.mozilla.org) | Web 技术文档。核心提供开发文档、代码协作、技术标准或工程工具。 | 开发者资源 | Web、文档、前端 | [爱翻墙](https://ifanqiang.com/sites/developer-mozilla-org) |
 | [web.dev](https://web.dev) | Google 维护的 Web 开发、性能、可访问性和最佳实践文档。 | 开发者资源 | Web、性能、文档 | [爱翻墙](https://ifanqiang.com/sites/web-dev) |
 | [Wikisource](https://wikisource.org/wiki/Wikisource:Main_Page) | 自由文本和文献资料库。核心提供结构化知识、参考资料或开放馆藏查询。 | 百科与开放资料 | 文献、百科、资料 | [爱翻墙](https://ifanqiang.com/sites/wikisource-org) |
-| [Kubernetes Docs](https://kubernetes.io/docs) | Kubernetes 官方文档。核心提供开发文档、代码协作、技术标准或工程工具。 | 开发者资源 | Kubernetes、文档、云原生 | [爱翻墙](https://ifanqiang.com/sites/kubernetes-io-docs) |
+| [Kubernetes Docs](https://kubernetes.io/docs/home/) | Kubernetes 官方文档，提供容器编排的入门教程、集群部署、核心概念、运维任务和 API 参考。 | 开发者资源 | Kubernetes、文档、云原生 | [爱翻墙](https://ifanqiang.com/sites/kubernetes-io-docs) |
 | [Wolfram MathWorld](https://mathworld.wolfram.com) | 数学百科和公式资料。核心提供结构化知识、参考资料或开放馆藏查询。 | 百科与开放资料 | 数学、百科、资料 | [爱翻墙](https://ifanqiang.com/sites/mathworld-wolfram-com) |
 | [React Docs](https://react.dev) | React 官方文档。核心提供开发文档、代码协作、技术标准或工程工具。 | 开发者资源 | React、前端、文档 | [爱翻墙](https://ifanqiang.com/sites/react-dev) |
 | [TypeScript Docs](https://www.typescriptlang.org/docs) | TypeScript 官方文档。核心提供开发文档、代码协作、技术标准或工程工具。 | 开发者资源 | TypeScript、文档、开发 | [爱翻墙](https://ifanqiang.com/sites/typescriptlang-org-docs) |

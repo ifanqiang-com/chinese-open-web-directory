@@ -25,8 +25,8 @@
 | [CMake Docs](https://cmake.org/documentation/) | CMake 官方文档，提供构建系统、命令、变量、模块和项目配置资料。核心提供开发文档、代码协作、技术标准、工程工具或 API 资料。 | 开发者资源 | CMake、构建工具、文档 | [爱翻墙](https://ifanqiang.com/sites/cmake-org-documentation) |
 | [GNU Make Manual](https://www.gnu.org/software/make/manual/) | GNU Make 手册，提供 Makefile 规则、变量、目标、函数和构建流程资料。核心提供开发文档、代码协作、技术标准、工程工具或 API 资料。 | 开发者资源 | Make、构建工具、文档 | [爱翻墙](https://ifanqiang.com/sites/gnu-org-software-make) |
 | [Storybook Docs](https://storybook.js.org/docs) | Storybook 官方文档，提供 UI 组件开发、文档、测试和设计系统资料。核心提供开发文档、代码协作、技术标准、工程工具或 API 资料。 | 开发者资源 | 组件、设计系统、文档 | [爱翻墙](https://ifanqiang.com/sites/storybook-js-org-docs) |
-| [Elastic Docs](https://www.elastic.co/guide/) | Elastic 官方指南，提供 Elasticsearch、Kibana、Logstash、安全和搜索资料。核心提供开发文档、代码协作、技术标准、工程工具或 API 资料。 | 开发者资源 | 搜索、日志、文档 | [爱翻墙](https://ifanqiang.com/sites/elastic-co-guide) |
 | [NATS Docs](https://docs.nats.io/) | NATS 官方文档，提供消息系统、JetStream、服务、集群和客户端资料。核心提供开发文档、代码协作、技术标准、工程工具或 API 资料。 | 开发者资源 | 消息系统、云原生、文档 | [爱翻墙](https://ifanqiang.com/sites/docs-nats-io) |
+| [GraphQL Docs](https://graphql.org/learn/) | GraphQL 官方学习资料，提供查询语言、Schema、类型系统、执行和最佳实践。核心提供开发文档、代码协作、技术标准、工程工具或 API 资料。 | 开发者资源 | GraphQL、API、文档 | [爱翻墙](https://ifanqiang.com/sites/graphql-org-learn) |
 
 ## 容器和云原生
 
@@ -35,7 +35,7 @@
 | 名称 | 简介 | 分类 | 标签 | 站内 |
 | --- | --- | --- | --- | --- |
 | [Docker Hub](https://hub.docker.com) | Docker 镜像仓库。核心提供开发文档、代码协作、技术标准或工程工具。 | 开发者资源 | Docker、容器、开发 | [爱翻墙](https://ifanqiang.com/sites/hub-docker-com) |
-| [Kubernetes Docs](https://kubernetes.io/docs) | Kubernetes 官方文档。核心提供开发文档、代码协作、技术标准或工程工具。 | 开发者资源 | Kubernetes、文档、云原生 | [爱翻墙](https://ifanqiang.com/sites/kubernetes-io-docs) |
+| [Kubernetes Docs](https://kubernetes.io/docs/home/) | Kubernetes 官方文档，提供容器编排的入门教程、集群部署、核心概念、运维任务和 API 参考。 | 开发者资源 | Kubernetes、文档、云原生 | [爱翻墙](https://ifanqiang.com/sites/kubernetes-io-docs) |
 | [Quarkus Guides](https://quarkus.io/guides/) | Quarkus 官方指南，提供云原生 Java、扩展、容器、测试和部署资料。核心提供开发文档、代码协作、技术标准、工程工具或 API 资料。 | 开发者资源 | Java、云原生、文档 | [爱翻墙](https://ifanqiang.com/sites/quarkus-io-guides) |
 | [Micronaut Docs](https://docs.micronaut.io/) | Micronaut 官方文档，提供 JVM 微服务、依赖注入、云原生和测试资料。核心提供开发文档、代码协作、技术标准、工程工具或 API 资料。 | 开发者资源 | Java、微服务、文档 | [爱翻墙](https://ifanqiang.com/sites/docs-micronaut-io) |
 | [Docker Docs](https://docs.docker.com/) | Docker 官方文档，提供容器、镜像、Compose、Build、Registry 和部署资料。核心提供开发文档、代码协作、技术标准、工程工具或 API 资料。 | 开发者资源 | Docker、容器、文档 | [爱翻墙](https://ifanqiang.com/sites/docs-docker-com) |
@@ -52,7 +52,7 @@
 | [Prometheus Docs](https://prometheus.io/docs/) | Prometheus 官方文档，提供监控、指标、PromQL、告警和服务发现资料。核心提供开发文档、代码协作、技术标准、工程工具或 API 资料。 | 开发者资源 | 监控、指标、文档 | [爱翻墙](https://ifanqiang.com/sites/prometheus-io-docs) |
 | [Grafana Docs](https://grafana.com/docs/) | Grafana 官方文档，提供仪表盘、数据源、告警、Loki、Tempo 和可观测性资料。核心提供开发文档、代码协作、技术标准、工程工具或 API 资料。 | 开发者资源 | 可观测性、仪表盘、文档 | [爱翻墙](https://ifanqiang.com/sites/grafana-com-docs) |
 | [OpenTelemetry Docs](https://opentelemetry.io/docs/) | OpenTelemetry 官方文档，提供 traces、metrics、logs、Collector 和 SDK 资料。核心提供开发文档、代码协作、技术标准、工程工具或 API 资料。 | 开发者资源 | 可观测性、标准、文档 | [爱翻墙](https://ifanqiang.com/sites/opentelemetry-io-docs) |
-| [Elastic Docs](https://www.elastic.co/guide/) | Elastic 官方指南，提供 Elasticsearch、Kibana、Logstash、安全和搜索资料。核心提供开发文档、代码协作、技术标准、工程工具或 API 资料。 | 开发者资源 | 搜索、日志、文档 | [爱翻墙](https://ifanqiang.com/sites/elastic-co-guide) |
+| [Elastic Docs](https://www.elastic.co/docs) | Elastic 官方文档，提供当前 Elastic Stack 和 Cloud Serverless 的部署、搜索、可观测性、安全与 API 参考，并保留旧版本文档入口。 | 开发者资源 | 搜索、日志、文档 | [爱翻墙](https://ifanqiang.com/sites/elastic-co-guide) |
 | [Apache Kafka Docs](https://kafka.apache.org/documentation/) | Kafka 官方文档，提供事件流、Producer、Consumer、Streams、Connect 和运维资料。核心提供开发文档、代码协作、技术标准、工程工具或 API 资料。 | 开发者资源 | 消息队列、事件流、文档 | [爱翻墙](https://ifanqiang.com/sites/kafka-apache-org-documentation) |
 | [RabbitMQ Docs](https://www.rabbitmq.com/docs) | RabbitMQ 官方文档，提供消息队列、交换机、集群、插件和运维资料。核心提供开发文档、代码协作、技术标准、工程工具或 API 资料。 | 开发者资源 | 消息队列、AMQP、文档 | [爱翻墙](https://ifanqiang.com/sites/rabbitmq-com-docs) |
 

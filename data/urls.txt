@@ -464,7 +464,7 @@ https://www.npmjs.com
 https://pypi.org
 https://mvnrepository.com
 https://hub.docker.com
-https://kubernetes.io/docs
+https://kubernetes.io/docs/home/
 https://react.dev
 https://www.typescriptlang.org/docs
 https://docs.python.org
@@ -517,7 +517,7 @@ https://www.swift.org/documentation/
 https://learn.microsoft.com/en-us/dotnet/
 https://docs.scala-lang.org/
 https://elixir.hexdocs.pm/
-https://www.erlang.org/docs
+https://www.erlang.org/docs.html
 https://www.haskell.org/documentation/
 https://ocaml.org/docs
 https://cran.r-project.org/manuals.html
@@ -574,7 +574,7 @@ https://docs.podman.io/
 https://prometheus.io/docs/
 https://grafana.com/docs/
 https://opentelemetry.io/docs/
-https://www.elastic.co/guide/
+https://www.elastic.co/docs
 https://kafka.apache.org/documentation/
 https://www.rabbitmq.com/docs
 https://docs.nats.io/
@@ -605,6 +605,7 @@ https://wiki.archlinux.org/
 https://ts.xcatliu.com/
 https://oi-wiki.org/
 https://tldr.sh/
+https://exercism.org/
 https://www.hello-algo.com/
 https://zh.javascript.info/
 https://vostride.com/
