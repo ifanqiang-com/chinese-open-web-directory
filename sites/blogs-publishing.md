@@ -1,6 +1,6 @@
 # 博客与出版
 
-共 85 个网站。点击名称可直接访问官网。
+共 86 个网站。点击名称可直接访问官网。
 
 | 网站 | 详情 | 简介 | 标签 | 语言 |
 | --- | --- | --- | --- | --- |
@@ -89,3 +89,4 @@
 | [Literary Hub](https://lithub.com/) | [详情](items/lithub-com.md) | Literary Hub 的出版或博客入口，长期发布 文学、出版、文章 相关的文章、评论和专题内容。 | 文学、出版、文章 | 英文 |
 | [Electric Literature](https://electricliterature.com/) | [详情](items/electricliterature-com.md) | Electric Literature 的出版或博客入口，长期发布 文学、小说、出版 相关的文章、评论和专题内容。 | 文学、小说、出版 | 英文 |
 | [The Millions](https://themillions.com/) | [详情](items/themillions-com.md) | The Millions 的出版或博客入口，长期发布 文学、书评、出版 相关的文章、评论和专题内容。 | 文学、书评、出版 | 英文 |
+| [小豆实战蓝皮书](https://xiaodouji.com/) | [详情](items/xiaodouji-com.md) | 豆包小豆的非官方中文图解指南，提供入门操作、提醒设置、商品盯价和办公整理等教程，并列出实测记录与待验证项目；可免注册阅读，具体功能以应用当前版本为准。 | 中文教程、人工智能、个人助理、图解指南 | 中文 |

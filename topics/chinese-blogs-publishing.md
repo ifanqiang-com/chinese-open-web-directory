@@ -65,6 +65,7 @@
 | [Nielsen Norman Group Articles](https://www.nngroup.com/articles/) | Nielsen Norman Group Articles 的出版或博客入口，长期发布 用户体验、研究、设计 相关的文章、评论和专题内容。 | 博客与出版 | 用户体验、研究、设计 | [爱翻墙](https://ifanqiang.com/sites/nngroup-com-articles) |
 | [The Marginalian](https://www.themarginalian.org/) | The Marginalian 的出版或博客入口，长期发布 文学、艺术、思想 相关的文章、评论和专题内容。 | 博客与出版 | 文学、艺术、思想 | [爱翻墙](https://ifanqiang.com/sites/themarginalian-org) |
 | [The Millions](https://themillions.com/) | The Millions 的出版或博客入口，长期发布 文学、书评、出版 相关的文章、评论和专题内容。 | 博客与出版 | 文学、书评、出版 | [爱翻墙](https://ifanqiang.com/sites/themillions-com) |
+| [小豆实战蓝皮书](https://xiaodouji.com/) | 豆包小豆的非官方中文图解指南，提供入门操作、提醒设置、商品盯价和办公整理等教程，并列出实测记录与待验证项目；可免注册阅读，具体功能以应用当前版本为准。 | 博客与出版 | 中文教程、人工智能、个人助理、图解指南 | [爱翻墙](https://ifanqiang.com/sites/xiaodouji-com) |
 
 ## 创作者和出版工具
 
