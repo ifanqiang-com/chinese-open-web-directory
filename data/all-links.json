@@ -4623,6 +4623,30 @@
     "profilePublishedAt": null
   },
   {
+    "uid": "xiaodouji-com",
+    "id": "xiaodouji-com",
+    "type": "site",
+    "name": "小豆实战蓝皮书",
+    "description": "豆包小豆的非官方中文图解指南，提供入门操作、提醒设置、商品盯价和办公整理等教程，并列出实测记录与待验证项目；可免注册阅读，具体功能以应用当前版本为准。",
+    "url": "https://xiaodouji.com/",
+    "category": "blogs-publishing",
+    "categoryName": "博客与出版",
+    "tags": [
+      "中文教程",
+      "人工智能",
+      "个人助理",
+      "图解指南"
+    ],
+    "language": "zh",
+    "hasApp": false,
+    "status": "active",
+    "featured": false,
+    "priority": 200,
+    "addedAt": "2026-12-02",
+    "sourceUrl": "https://xiaodouji.com/check.html",
+    "profilePublishedAt": null
+  },
+  {
     "uid": "bbc-com-news",
     "id": "bbc-com-news",
     "type": "site",

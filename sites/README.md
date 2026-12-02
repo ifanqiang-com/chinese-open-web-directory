@@ -9,7 +9,7 @@
 | [视频与流媒体](video-streaming.md) | 75 |
 | [社交平台](social-platforms.md) | 50 |
 | [论坛社区](forums-communities.md) | 253 |
-| [博客与出版](blogs-publishing.md) | 85 |
+| [博客与出版](blogs-publishing.md) | 86 |
 | [播客与音频](podcasts-audio.md) | 63 |
 | [搜索与发现](search-discovery.md) | 56 |
 | [百科与开放资料](encyclopedia-open-data.md) | 71 |
