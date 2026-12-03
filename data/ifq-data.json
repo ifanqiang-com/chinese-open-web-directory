@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-02T07:59:40.710Z",
+  "generatedAt": "2026-12-03T10:13:23.973Z",
   "source": "production-database",
   "siteUrl": "https://ifanqiang.com",
   "production": {
-    "sitesTotal": 1525,
+    "sitesTotal": 1526,
     "sitesPublic": 1443,
     "youtubeTotal": 69,
     "youtubePublic": 67,
@@ -11893,9 +11893,9 @@
       "uid": "laravel-com-docs",
       "id": "laravel-com-docs",
       "type": "site",
-      "name": "Laravel Docs",
+      "name": "Laravel PHP Docs",
       "description": "Laravel 官方文档，提供 PHP Web 框架、路由、数据库、队列和认证资料。",
-      "url": "https://laravel.com/framework/docs",
+      "url": "https://laravel.com/php/docs/installation",
       "category": "developer-resources",
       "categoryName": "开发者资源",
       "tags": [
@@ -11909,7 +11909,7 @@
       "featured": false,
       "priority": 49,
       "addedAt": "2026-06-08",
-      "sourceUrl": "https://laravel.com/framework/docs",
+      "sourceUrl": "https://laravel.com/php/docs/installation",
       "profilePublishedAt": null
     },
     {
@@ -14240,6 +14240,30 @@
       "profilePublishedAt": null
     },
     {
+      "uid": "visualgo-net-zh",
+      "id": "visualgo-net-zh",
+      "type": "site",
+      "name": "VisuAlgo 中文版",
+      "description": "通过交互动画学习数据结构与算法，提供排序、链表、树和图算法的中文讲解，可自行输入数据观察执行步骤。适合编程入门、课程复习与教学演示；部分训练功能需要账户。",
+      "url": "https://visualgo.net/zh",
+      "category": "developer-resources",
+      "categoryName": "开发者资源",
+      "tags": [
+        "算法",
+        "数据结构",
+        "可视化",
+        "中文学习"
+      ],
+      "language": "zh",
+      "hasApp": false,
+      "status": "active",
+      "featured": false,
+      "priority": 200,
+      "addedAt": "2026-12-03",
+      "sourceUrl": "https://www.comp.nus.edu.sg/features/2020stevenhalim/",
+      "profilePublishedAt": null
+    },
+    {
       "uid": "hello-algo-com",
       "id": "hello-algo-com",
       "type": "site",
@@ -15242,29 +15266,6 @@
       "priority": 42,
       "addedAt": "2026-06-17",
       "sourceUrl": "https://www.google.com/alerts",
-      "profilePublishedAt": null
-    },
-    {
-      "uid": "search-wikimedia-org",
-      "id": "search-wikimedia-org",
-      "type": "site",
-      "name": "Wikimedia Search",
-      "description": "Wikimedia Search 的发现工具入口，可用于 维基、搜索、知识 等资源搜索、目录浏览和趋势发现。",
-      "url": "https://search.wikimedia.org/",
-      "category": "search-discovery",
-      "categoryName": "搜索与发现",
-      "tags": [
-        "维基",
-        "搜索",
-        "知识"
-      ],
-      "language": "multi",
-      "hasApp": false,
-      "status": "active",
-      "featured": false,
-      "priority": 43,
-      "addedAt": "2026-06-17",
-      "sourceUrl": "https://search.wikimedia.org/",
       "profilePublishedAt": null
     },
     {

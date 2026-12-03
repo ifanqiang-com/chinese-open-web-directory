@@ -1,6 +1,6 @@
 # 开发者资源
 
-共 154 个网站。点击名称可直接访问官网。
+共 155 个网站。点击名称可直接访问官网。
 
 | 网站 | 详情 | 简介 | 标签 | 语言 |
 | --- | --- | --- | --- | --- |
@@ -53,7 +53,7 @@
 | [Deno Docs](https://docs.deno.com/runtime/) | [详情](items/docs-deno-com.md) | Deno 官方文档，提供 JavaScript/TypeScript 运行时、工具链、部署和 API 资料。 | Deno、TypeScript、文档 | 英文 |
 | [Bun Docs](https://bun.sh/docs) | [详情](items/bun-sh-docs.md) | Bun 官方文档，提供 JavaScript 运行时、包管理器、测试器和构建工具资料。 | Bun、JavaScript、文档 | 英文 |
 | [PHP Docs](https://www.php.net/docs.php) | [详情](items/php-net-docs-php.md) | PHP 官方文档，提供语言语法、标准库、扩展、函数参考和版本资料。 | PHP、语言文档、后端 | 多语言 |
-| [Laravel Docs](https://laravel.com/framework/docs) | [详情](items/laravel-com-docs.md) | Laravel 官方文档，提供 PHP Web 框架、路由、数据库、队列和认证资料。 | Laravel、PHP、文档 | 英文 |
+| [Laravel PHP Docs](https://laravel.com/php/docs/installation) | [详情](items/laravel-com-docs.md) | Laravel 官方文档，提供 PHP Web 框架、路由、数据库、队列和认证资料。 | Laravel、PHP、文档 | 英文 |
 | [Django Docs](https://docs.djangoproject.com/) | [详情](items/docs-djangoproject-com.md) | Django 官方文档，提供 Python Web 框架、ORM、模板、认证和部署资料。 | Django、Python、文档 | 英文 |
 | [Rails Guides](https://guides.rubyonrails.org/) | [详情](items/guides-rubyonrails-org.md) | Ruby on Rails 官方指南，提供 MVC、Active Record、路由、测试和部署资料。 | Rails、Ruby、文档 | 英文 |
 | [FastAPI Docs](https://fastapi.tiangolo.com/) | [详情](items/fastapi-tiangolo-com.md) | FastAPI 官方文档，提供 Python API 框架、类型注解、验证、异步和部署资料。 | FastAPI、Python、API | 英文 |
@@ -155,6 +155,7 @@
 | [OI Wiki](https://oi-wiki.org/) | [详情](items/oi-wiki-org.md) | 社区维护的中文算法与编程竞赛知识库，提供数据结构、动态规划、图论、计算几何和竞赛工具的讲解、示例与学习资料。 | 算法、数据结构、编程竞赛、中文资料 | 中文 |
 | [tldr pages](https://tldr.sh/) | [详情](items/tldr-sh.md) | 社区维护的命令行速查手册，用简短示例说明 Linux、macOS、Windows 等常用工具的用法，提供简体中文等多语言页面、网页阅读和命令行客户端。 | 命令行、速查手册、中文资料、开源 | 多语言 |
 | [Exercism](https://exercism.org/) | [详情](items/exercism-org.md) | 免费编程练习与代码辅导平台，提供 Python、JavaScript、Rust 等语言练习、自动反馈和社区导师指导。适合希望通过实践巩固编程能力的读者；提交练习需要注册，学习资料以英文为主。 | 编程练习、开源、代码辅导 | 英文 |
+| [VisuAlgo 中文版](https://visualgo.net/zh) | [详情](items/visualgo-net-zh.md) | 通过交互动画学习数据结构与算法，提供排序、链表、树和图算法的中文讲解，可自行输入数据观察执行步骤。适合编程入门、课程复习与教学演示；部分训练功能需要账户。 | 算法、数据结构、可视化、中文学习 | 中文 |
 | [Hello 算法](https://www.hello-algo.com/) | [详情](items/hello-algo-com.md) | 开源的数据结构与算法教程，提供中文图解、多种编程语言示例、在线阅读及练习，适合算法入门与复习。 | 算法、数据结构、中文、开源 | 中文 |
 | [现代 JavaScript 教程](https://zh.javascript.info/) | [详情](items/zh-javascript-info.md) | 现代 JavaScript 教程的中文版本，系统讲解语言基础、对象、异步编程、浏览器 DOM 与事件，并提供配套习题。 | JavaScript、中文、教程、前端 | 中文 |
 | [Agent QA](https://vostride.com/) | [详情](items/vostride-com.md) | 面向 Web 和移动应用的自动化质量保证工具，可用自然语言编写测试，通过 CLI 或 MCP 执行，并保留可审查的步骤、截图和结果证据。 | AI、软件测试、自动化、MCP、开发者工具 | 英文 |

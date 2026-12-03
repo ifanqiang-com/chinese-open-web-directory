@@ -1,0 +1,60 @@
+[
+  {
+    "type": "site",
+    "action": "update",
+    "id": "laravel-com-docs",
+    "fields": {
+      "name": "Laravel PHP Docs",
+      "url": "https://laravel.com/php/docs/installation",
+      "source_url": "https://laravel.com/php/docs/installation"
+    },
+    "evidence": [
+      "https://laravel.com/framework/docs",
+      "https://laravel.com/php/docs",
+      "https://laravel.com/php/docs/installation"
+    ],
+    "reason": "旧文档入口 301 跳转至 /php/docs；官方导航及页面 canonical 确认 /php/docs/installation。名称明确 PHP 文档；现有简介、分类、标签及语言仍准确。"
+  },
+  {
+    "type": "site",
+    "action": "archive",
+    "id": "search-wikimedia-org",
+    "reason": "权威 DNS 与两个独立递归解析器均返回 NXDOMAIN；Wikimedia 官方清理工单明确删除该过时子域。保留数据库记录，设为 archived、visible=false。",
+    "evidence": [
+      "https://phabricator.wikimedia.org/T444019",
+      "https://phabricator.wikimedia.org/T316296"
+    ]
+  },
+  {
+    "type": "site",
+    "action": "add",
+    "id": "visualgo-net-zh",
+    "fields": {
+      "id": "visualgo-net-zh",
+      "name": "VisuAlgo 中文版",
+      "url": "https://visualgo.net/zh",
+      "category": "开发者资源",
+      "description": "通过交互动画学习数据结构与算法，提供排序、链表、树和图算法的中文讲解，可自行输入数据观察执行步骤。适合编程入门、课程复习与教学演示；部分训练功能需要账户。",
+      "tags": [
+        "算法",
+        "数据结构",
+        "可视化",
+        "中文学习"
+      ],
+      "language": "zh",
+      "has_app": false,
+      "status": "active",
+      "visible": true,
+      "featured": false,
+      "priority": 200,
+      "added_at": "2026-12-03",
+      "source_url": "https://www.comp.nus.edu.sg/features/2020stevenhalim/"
+    },
+    "evidence": [
+      "https://visualgo.net/zh",
+      "https://visualgo.net/zh/sorting",
+      "https://www.comp.nus.edu.sg/features/2020stevenhalim/"
+    ],
+    "reason": "中文首页与排序模块公开可访问；NUS 官方文章确认项目由其团队于 2011 年建立，当前首页披露 Optiver 赞助。所有状态记录中无重复 ID 或域名，未发现排除类别证据。"
+  }
+]
