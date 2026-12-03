@@ -11,11 +11,11 @@
 | [论坛社区](forums-communities.md) | 253 |
 | [博客与出版](blogs-publishing.md) | 86 |
 | [播客与音频](podcasts-audio.md) | 63 |
-| [搜索与发现](search-discovery.md) | 56 |
+| [搜索与发现](search-discovery.md) | 55 |
 | [百科与开放资料](encyclopedia-open-data.md) | 71 |
 | [学术研究](academic-research.md) | 87 |
 | [财经与数据](finance-data.md) | 79 |
 | [应用与下载](apps-downloads.md) | 71 |
-| [开发者资源](developer-resources.md) | 154 |
+| [开发者资源](developer-resources.md) | 155 |
 | [生活出行](life-travel.md) | 106 |
 | [隐私安全](privacy-security.md) | 78 |

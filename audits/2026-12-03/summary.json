@@ -1,0 +1,31 @@
+{
+  "runAt": "2026-12-03T10:13:26.182252+00:00",
+  "mainUrlChecks": 1670,
+  "publicSites": 1443,
+  "publicChannels": 67,
+  "independentPublicUrlChecks": 123,
+  "added": 1,
+  "updated": 1,
+  "migrated": 1,
+  "archived": 1,
+  "pendingMainUrls": 192,
+  "recoveredFromPrevious": 40,
+  "statuses": {
+    "200": 1508,
+    "403": 100,
+    "429": 14,
+    "404": 1,
+    "522": 1,
+    "0": 17,
+    "401": 7,
+    "202": 11,
+    "406": 4,
+    "412": 2,
+    "500": 1,
+    "503": 1,
+    "400": 1,
+    "302": 1,
+    "402": 1
+  },
+  "staticDeployed": false
+}

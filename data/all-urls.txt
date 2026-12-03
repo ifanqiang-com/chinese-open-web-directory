@@ -505,7 +505,7 @@ https://tailwindcss.com/docs
 https://docs.deno.com/runtime/
 https://bun.sh/docs
 https://www.php.net/docs.php
-https://laravel.com/framework/docs
+https://laravel.com/php/docs/installation
 https://docs.djangoproject.com/
 https://guides.rubyonrails.org/
 https://fastapi.tiangolo.com/
@@ -607,6 +607,7 @@ https://ts.xcatliu.com/
 https://oi-wiki.org/
 https://tldr.sh/
 https://exercism.org/
+https://visualgo.net/zh
 https://www.hello-algo.com/
 https://zh.javascript.info/
 https://vostride.com/
@@ -651,7 +652,6 @@ https://www.gdeltproject.org/
 https://query.wikidata.org/
 https://books.google.com/
 https://www.google.com/alerts
-https://search.wikimedia.org/
 https://www.crunchbase.com/
 https://www.g2.com/
 https://www.capterra.com/

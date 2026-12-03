@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-02T07:59:40.710Z",
+  "generatedAt": "2026-12-03T10:13:23.973Z",
   "source": "production-database",
   "siteUrl": "https://ifanqiang.com",
   "production": {
-    "sitesTotal": 1525,
+    "sitesTotal": 1526,
     "sitesPublic": 1443,
     "youtubeTotal": 69,
     "youtubePublic": 67,

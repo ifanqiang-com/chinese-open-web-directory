@@ -1,6 +1,6 @@
 # 搜索与发现
 
-共 56 个网站。点击名称可直接访问官网。
+共 55 个网站。点击名称可直接访问官网。
 
 | 网站 | 详情 | 简介 | 标签 | 语言 |
 | --- | --- | --- | --- | --- |
@@ -45,7 +45,6 @@
 | [Wikidata Query Service](https://query.wikidata.org/) | [详情](items/query-wikidata-org.md) | Wikidata SPARQL 查询入口，提供结构化知识图谱检索、示例和可视化结果。核心提供网页、资料、代码、趋势或垂直内容检索入口。 | 知识图谱、SPARQL、数据 | 多语言 |
 | [Google Books](https://books.google.com/) | [详情](items/books-google-com.md) | Google Books 的发现工具入口，可用于 图书、搜索、阅读 等资源搜索、目录浏览和趋势发现。 | 图书、搜索、阅读 | 多语言 |
 | [Google Alerts](https://www.google.com/alerts) | [详情](items/google-com-alerts.md) | Google Alerts 的发现工具入口，可用于 监测、搜索、提醒 等资源搜索、目录浏览和趋势发现。 | 监测、搜索、提醒 | 多语言 |
-| [Wikimedia Search](https://search.wikimedia.org/) | [详情](items/search-wikimedia-org.md) | Wikimedia Search 的发现工具入口，可用于 维基、搜索、知识 等资源搜索、目录浏览和趋势发现。 | 维基、搜索、知识 | 多语言 |
 | [Crunchbase](https://www.crunchbase.com/) | [详情](items/crunchbase-com.md) | Crunchbase 的发现工具入口，可用于 公司、融资、搜索 等资源搜索、目录浏览和趋势发现。 | 公司、融资、搜索 | 英文 |
 | [G2](https://www.g2.com/) | [详情](items/g2-com.md) | G2 的发现工具入口，可用于 软件、评价、发现 等资源搜索、目录浏览和趋势发现。 | 软件、评价、发现 | 英文 |
 | [Capterra](https://www.capterra.com/) | [详情](items/capterra-com.md) | Capterra 的发现工具入口，可用于 软件、评价、发现 等资源搜索、目录浏览和趋势发现。 | 软件、评价、发现 | 英文 |

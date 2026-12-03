@@ -1,0 +1,12 @@
+{
+  "checked": 123,
+  "statuses": {
+    "200": 118,
+    "403": 2,
+    "406": 2,
+    "451": 1
+  },
+  "hardErrors": 0,
+  "changedFinalUrl": 5,
+  "changedFinalUrlReview": "Four same-host routing changes; one returned to its original hostname. No newly observed cross-host destination."
+}

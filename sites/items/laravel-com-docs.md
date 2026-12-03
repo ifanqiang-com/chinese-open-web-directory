@@ -1,13 +1,13 @@
-# Laravel Docs
+# Laravel PHP Docs
 
-- 官网：[https://laravel.com/framework/docs](https://laravel.com/framework/docs)
+- 官网：[https://laravel.com/php/docs/installation](https://laravel.com/php/docs/installation)
 - 爱翻墙详情：[https://ifanqiang.com/sites/laravel-com-docs](https://ifanqiang.com/sites/laravel-com-docs)
 - 分类：开发者资源
 - 标签：Laravel、PHP、文档
 - 语言：英文
 - 移动端：未标注 App
 - 收录日期：2026-06-08
-- 原始链接：[https://laravel.com/framework/docs](https://laravel.com/framework/docs)
+- 原始链接：[https://laravel.com/php/docs/installation](https://laravel.com/php/docs/installation)
 
 ## 简介
 
