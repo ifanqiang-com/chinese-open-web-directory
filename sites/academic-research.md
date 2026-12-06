@@ -47,7 +47,7 @@
 | [OpenAIRE](https://www.openaire.eu/) | [详情](items/openaire-eu.md) | 欧洲开放科学基础设施，提供项目、论文、数据集、机构和资助关系发现。核心提供论文、作者、数据集、实验记录或学术出版信息检索。 | 开放科学、欧洲、研究 | 英文 |
 | [OpenReview](https://openreview.net/) | [详情](items/openreview-net.md) | 开放同行评审平台，提供会议投稿、评审、讨论、论文和作者资料。核心提供论文、作者、数据集、实验记录或学术出版信息检索。 | 同行评审、会议、论文 | 英文 |
 | [Dimensions](https://www.dimensions.ai/) | [详情](items/dimensions-ai.md) | 研究信息平台，提供论文、资助、专利、临床试验和引用分析入口。核心提供论文、作者、数据集、实验记录或学术出版信息检索。 | 研究分析、论文、资助 | 英文 |
-| [PsyArXiv](https://osf.io/preprints/psyarxiv) | [详情](items/osf-io-preprints-psyarxiv.md) | 心理学预印本平台，提供心理学研究早期论文和开放科学资料。核心提供论文、作者、数据集、实验记录或学术出版信息检索。 | 心理学、预印本、论文 | 英文 |
+| [PsyArXiv](https://www.psyarxiv.org/) | [详情](items/osf-io-preprints-psyarxiv.md) | 由心理科学改进学会（SIPS）维护的心理学预印本平台，可按主题检索和阅读研究论文；2026 年 12 月迁至 Knowledge Futures 支持的新平台。预印本不等同于经过同行评审的定稿。 | 心理学、预印本、论文 | 英文 |
 | [SocArXiv](https://osf.io/preprints/socarxiv) | [详情](items/osf-io-preprints-socarxiv.md) | 社会科学预印本平台，提供社会学、政治学、传播和相关领域早期论文。核心提供论文、作者、数据集、实验记录或学术出版信息检索。 | 社科、预印本、论文 | 英文 |
 | [EarthArXiv](https://eartharxiv.org/) | [详情](items/eartharxiv-org.md) | 地球科学预印本平台，提供地质、气候、海洋和环境科学早期论文。核心提供论文、作者、数据集、实验记录或学术出版信息检索。 | 地球科学、预印本、论文 | 英文 |
 | [Hugging Face Papers](https://huggingface.co/papers) | [详情](items/huggingface-co-papers.md) | Hugging Face 论文发现入口，聚合机器学习论文、社区讨论、代码模型链接和每日热门研究。核心提供论文、作者、数据集、实验记录或学术出版信息检索。 | 论文发现、机器学习、AI | 英文 |

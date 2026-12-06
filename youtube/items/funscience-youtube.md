@@ -1,4 +1,4 @@
-# 芳斯塔芙
+# 芳斯塔芙Fun Stuff
 
 - YouTube：[https://www.youtube.com/channel/UClLEMac0ZjZCsVOTiaBtJBg](https://www.youtube.com/channel/UClLEMac0ZjZCsVOTiaBtJBg)
 - 爱翻墙详情：[https://ifanqiang.com/youtube/funscience-youtube](https://ifanqiang.com/youtube/funscience-youtube)

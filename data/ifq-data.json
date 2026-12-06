@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-03T10:13:23.973Z",
+  "generatedAt": "2026-12-06T10:07:01.940Z",
   "source": "production-database",
   "siteUrl": "https://ifanqiang.com",
   "production": {
-    "sitesTotal": 1526,
+    "sitesTotal": 1527,
     "sitesPublic": 1443,
     "youtubeTotal": 69,
     "youtubePublic": 67,
@@ -19,7 +19,7 @@
     "categories": 25,
     "allLinks": 1510,
     "topics": 30,
-    "topicResolvedItems": 1687,
+    "topicResolvedItems": 1688,
     "sitesWithProfile": 0,
     "markdownFiles": 1568
   },
@@ -8121,8 +8121,8 @@
       "id": "osf-io-preprints-psyarxiv",
       "type": "site",
       "name": "PsyArXiv",
-      "description": "心理学预印本平台，提供心理学研究早期论文和开放科学资料。核心提供论文、作者、数据集、实验记录或学术出版信息检索。",
-      "url": "https://osf.io/preprints/psyarxiv",
+      "description": "由心理科学改进学会（SIPS）维护的心理学预印本平台，可按主题检索和阅读研究论文；2026 年 12 月迁至 Knowledge Futures 支持的新平台。预印本不等同于经过同行评审的定稿。",
+      "url": "https://www.psyarxiv.org/",
       "category": "academic-research",
       "categoryName": "学术研究",
       "tags": [
@@ -8136,7 +8136,7 @@
       "featured": false,
       "priority": 51,
       "addedAt": "2026-06-09",
-      "sourceUrl": "https://osf.io/preprints/psyarxiv",
+      "sourceUrl": "https://www.psyarxiv.org/",
       "profilePublishedAt": null
     },
     {
@@ -14264,6 +14264,30 @@
       "profilePublishedAt": null
     },
     {
+      "uid": "zh-d2l-ai",
+      "id": "zh-d2l-ai",
+      "type": "site",
+      "name": "动手学深度学习",
+      "description": "面向中文读者的开源深度学习教材，将数学讲解、可运行代码和讨论结合起来，涵盖基础知识、神经网络与模型训练，适合按章节自学和课程配套练习。",
+      "url": "https://zh.d2l.ai/",
+      "category": "developer-resources",
+      "categoryName": "开发者资源",
+      "tags": [
+        "深度学习",
+        "机器学习",
+        "中文教材",
+        "开源"
+      ],
+      "language": "zh",
+      "hasApp": false,
+      "status": "active",
+      "featured": false,
+      "priority": 200,
+      "addedAt": "2026-12-06",
+      "sourceUrl": "https://github.com/d2l-ai/d2l-zh",
+      "profilePublishedAt": null
+    },
+    {
       "uid": "hello-algo-com",
       "id": "hello-algo-com",
       "type": "site",
@@ -16713,29 +16737,6 @@
       "priority": 50,
       "addedAt": "2026-06-17",
       "sourceUrl": "https://megaphone.spotify.com/",
-      "profilePublishedAt": null
-    },
-    {
-      "uid": "luminarypodcasts-com",
-      "id": "luminarypodcasts-com",
-      "type": "site",
-      "name": "Luminary",
-      "description": "Luminary 的音频入口，覆盖 播客、订阅、音频 等播客、节目或音频发布场景。",
-      "url": "https://luminarypodcasts.com/",
-      "category": "podcasts-audio",
-      "categoryName": "播客与音频",
-      "tags": [
-        "播客",
-        "订阅",
-        "音频"
-      ],
-      "language": "en",
-      "hasApp": true,
-      "status": "active",
-      "featured": false,
-      "priority": 51,
-      "addedAt": "2026-06-17",
-      "sourceUrl": "https://luminarypodcasts.com/",
       "profilePublishedAt": null
     },
     {
@@ -34005,7 +34006,7 @@
       "uid": "funscience-youtube",
       "id": "funscience-youtube",
       "type": "youtube-channel",
-      "name": "芳斯塔芙",
+      "name": "芳斯塔芙Fun Stuff",
       "description": "科普内容频道，使用动画和实验解释科学概念、自然现象、人体知识和生活问题。",
       "url": "https://www.youtube.com/channel/UClLEMac0ZjZCsVOTiaBtJBg",
       "category": "youtube-knowledge-education",

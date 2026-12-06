@@ -63,7 +63,7 @@
 | [啾啾鞋](https://www.youtube.com/@chuchushoeTW) | 台湾知识型创作者，内容涵盖科学冷知识、心理学、社会现象和书籍概念整理。 | 知识教育 | 知识、科学、心理 | [爱翻墙](https://ifanqiang.com/youtube/chuchushoe-youtube) |
 | [李自然说](https://www.youtube.com/channel/UCgLUl1WDoDXUtxPaZeSZHsw) | 商业科技叙事频道，解析创业公司、互联网产品、技术趋势和商业模式变化。 | 商业财经 | 商业、科技、创业 | [爱翻墙](https://ifanqiang.com/youtube/linvo-youtube) |
 | [科技狗 3C Dog](https://www.youtube.com/channel/UC5r-9EMDERXlUni-UWAtTdg) | 数码评测频道，覆盖智能手机、电脑周边、相机设备、家电和使用体验比较。 | 科技与数码 | 评测、数码、硬件 | [爱翻墙](https://ifanqiang.com/youtube/techdog-youtube) |
-| [芳斯塔芙](https://www.youtube.com/channel/UClLEMac0ZjZCsVOTiaBtJBg) | 科普内容频道，使用动画和实验解释科学概念、自然现象、人体知识和生活问题。 | 知识教育 | 科普、动画、自然 | [爱翻墙](https://ifanqiang.com/youtube/funscience-youtube) |
+| [芳斯塔芙Fun Stuff](https://www.youtube.com/channel/UClLEMac0ZjZCsVOTiaBtJBg) | 科普内容频道，使用动画和实验解释科学概念、自然现象、人体知识和生活问题。 | 知识教育 | 科普、动画、自然 | [爱翻墙](https://ifanqiang.com/youtube/funscience-youtube) |
 | [文森说书](https://www.youtube.com/channel/UCPgGtH2PxZ9xR0ehzQ27FHw) | 读书和知识整理频道，围绕商业、心理、社会科学和个人成长类书籍做结构化讲解。 | 知识教育 | 读书、知识、心理 | [爱翻墙](https://ifanqiang.com/youtube/vincentbook-youtube) |
 
 ## 常见问题

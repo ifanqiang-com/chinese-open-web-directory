@@ -18,6 +18,7 @@
 | [Learn Git Branching](https://learngitbranching.js.org/) | 交互式 Git 学习工具，通过可视化提交树和练习关卡讲解分支、合并、变基与远程协作；支持简体中文、繁体中文等语言，无需安装。 | 开发者资源 | Git、可视化、交互教程、中文 | [爱翻墙](https://ifanqiang.com/sites/learngitbranching-js-org) |
 | [Read the Docs](https://about.readthedocs.com/) | Read the Docs 的开发者文档入口，覆盖 文档托管、开源、开发 等技术栈、工具或标准资料。 | 开发者资源 | 文档托管、开源、开发 | [爱翻墙](https://ifanqiang.com/sites/readthedocs-org) |
 | [tldr pages](https://tldr.sh/) | 社区维护的命令行速查手册，用简短示例说明 Linux、macOS、Windows 等常用工具的用法，提供简体中文等多语言页面、网页阅读和命令行客户端。 | 开发者资源 | 命令行、速查手册、中文资料、开源 | [爱翻墙](https://ifanqiang.com/sites/tldr-sh) |
+| [动手学深度学习](https://zh.d2l.ai/) | 面向中文读者的开源深度学习教材，将数学讲解、可运行代码和讨论结合起来，涵盖基础知识、神经网络与模型训练，适合按章节自学和课程配套练习。 | 开发者资源 | 深度学习、机器学习、中文教材、开源 | [爱翻墙](https://ifanqiang.com/sites/zh-d2l-ai) |
 | [Exercism](https://exercism.org/) | 免费编程练习与代码辅导平台，提供 Python、JavaScript、Rust 等语言练习、自动反馈和社区导师指导。适合希望通过实践巩固编程能力的读者；提交练习需要注册，学习资料以英文为主。 | 开发者资源 | 编程练习、开源、代码辅导 | [爱翻墙](https://ifanqiang.com/sites/exercism-org) |
 | [Hello 算法](https://www.hello-algo.com/) | 开源的数据结构与算法教程，提供中文图解、多种编程语言示例、在线阅读及练习，适合算法入门与复习。 | 开发者资源 | 算法、数据结构、中文、开源 | [爱翻墙](https://ifanqiang.com/sites/hello-algo-com) |
 

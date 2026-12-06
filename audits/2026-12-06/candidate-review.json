@@ -1,0 +1,20 @@
+[
+  {
+    "url": "https://zh.d2l.ai/",
+    "decision": "add",
+    "evidence": [
+      "https://zh.d2l.ai/",
+      "https://github.com/d2l-ai/d2l-zh",
+      "https://d2l.ai/chapter_preface/index.html"
+    ]
+  },
+  {
+    "url": "https://www.hello-algo.com/",
+    "decision": "skip-duplicate"
+  },
+  {
+    "url": "https://hellogithub.com/",
+    "decision": "defer",
+    "reason": "聚合内容范围较广，本轮未完成所推荐项目的内容边界核验，不作不合规断言。"
+  }
+]
