@@ -1,6 +1,6 @@
 # 播客与音频
 
-共 63 个网站。点击名称可直接访问官网。
+共 62 个网站。点击名称可直接访问官网。
 
 | 网站 | 详情 | 简介 | 标签 | 语言 |
 | --- | --- | --- | --- | --- |
@@ -53,7 +53,6 @@
 | [Audio.com](https://audio.com/) | [详情](items/audio-com.md) | Audio.com 的音频入口，覆盖 音频、托管、创作者 等播客、节目或音频发布场景。 | 音频、托管、创作者 | 英文 |
 | [Audioboom](https://audioboom.com/) | [详情](items/audioboom-com.md) | Audioboom 的音频入口，覆盖 播客、托管、广告 等播客、节目或音频发布场景。 | 播客、托管、广告 | 英文 |
 | [Megaphone](https://megaphone.spotify.com/) | [详情](items/megaphone-fm.md) | Megaphone 的音频入口，覆盖 播客、托管、广告 等播客、节目或音频发布场景。 | 播客、托管、广告 | 英文 |
-| [Luminary](https://luminarypodcasts.com/) | [详情](items/luminarypodcasts-com.md) | Luminary 的音频入口，覆盖 播客、订阅、音频 等播客、节目或音频发布场景。 | 播客、订阅、音频 | 英文 |
 | [BBC Podcasts](https://www.bbc.co.uk/sounds/podcasts) | [详情](items/bbc-co-uk-podcasts.md) | BBC Podcasts 的音频入口，覆盖 播客、英国、音频 等播客、节目或音频发布场景。 | 播客、英国、音频 | 英文 |
 | [CBC Podcasts](https://www.cbc.ca/radio/podcasts) | [详情](items/cbc-ca-radio-podcasts.md) | CBC Podcasts 的音频入口，覆盖 播客、加拿大、音频 等播客、节目或音频发布场景。 | 播客、加拿大、音频 | 英文 |
 | [ABC Podcasts](https://www.abc.net.au/listen/podcasts) | [详情](items/abc-net-au-listen-podcasts.md) | ABC Podcasts 的音频入口，覆盖 播客、澳大利亚、音频 等播客、节目或音频发布场景。 | 播客、澳大利亚、音频 | 英文 |

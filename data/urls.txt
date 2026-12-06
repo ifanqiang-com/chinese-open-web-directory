@@ -341,7 +341,7 @@ https://unpaywall.org/
 https://www.openaire.eu/
 https://openreview.net/
 https://www.dimensions.ai/
-https://osf.io/preprints/psyarxiv
+https://www.psyarxiv.org/
 https://osf.io/preprints/socarxiv
 https://eartharxiv.org/
 https://huggingface.co/papers
@@ -608,6 +608,7 @@ https://oi-wiki.org/
 https://tldr.sh/
 https://exercism.org/
 https://visualgo.net/zh
+https://zh.d2l.ai/
 https://www.hello-algo.com/
 https://zh.javascript.info/
 https://vostride.com/
@@ -715,7 +716,6 @@ https://fyyd.de/
 https://audio.com/
 https://audioboom.com/
 https://megaphone.spotify.com/
-https://luminarypodcasts.com/
 https://www.bbc.co.uk/sounds/podcasts
 https://www.cbc.ca/radio/podcasts
 https://www.abc.net.au/listen/podcasts

@@ -58,7 +58,7 @@
 | [股癌 Gooaye](https://www.youtube.com/@Gooaye) | 台湾财经评论和播客频道，围绕股市、科技产业、宏观环境和投资情绪做讨论。 | 商业财经 | 股市、播客、财经 | [爱翻墙](https://ifanqiang.com/youtube/gooaye-youtube) |
 | [Cheap](https://www.youtube.com/channel/UCGGrblndNzi86WY5lJkQJiA) | 台湾历史和交通议题频道，用大众化叙事讲历史故事、城市规划和公共交通议题。 | 知识教育 | 历史、交通、台湾 | [爱翻墙](https://ifanqiang.com/youtube/cheap-history-youtube) |
 | [X 调查](https://www.youtube.com/channel/UCOyshL6rKK1GqwoEfy_ehBg) | 案件和社会事件叙事频道，整理真实事件、人物背景、时间线和相关公开资料。 | 知识教育 | 案件、叙事、资料 | [爱翻墙](https://ifanqiang.com/youtube/x-investigations-youtube) |
-| [芳斯塔芙](https://www.youtube.com/channel/UClLEMac0ZjZCsVOTiaBtJBg) | 科普内容频道，使用动画和实验解释科学概念、自然现象、人体知识和生活问题。 | 知识教育 | 科普、动画、自然 | [爱翻墙](https://ifanqiang.com/youtube/funscience-youtube) |
+| [芳斯塔芙Fun Stuff](https://www.youtube.com/channel/UClLEMac0ZjZCsVOTiaBtJBg) | 科普内容频道，使用动画和实验解释科学概念、自然现象、人体知识和生活问题。 | 知识教育 | 科普、动画、自然 | [爱翻墙](https://ifanqiang.com/youtube/funscience-youtube) |
 | [文森说书](https://www.youtube.com/channel/UCPgGtH2PxZ9xR0ehzQ27FHw) | 读书和知识整理频道，围绕商业、心理、社会科学和个人成长类书籍做结构化讲解。 | 知识教育 | 读书、知识、心理 | [爱翻墙](https://ifanqiang.com/youtube/vincentbook-youtube) |
 | [Mandarin Corner](https://www.youtube.com/@MandarinCorner2) | 面向中文学习者的频道，提供真实语速访谈、词汇讲解、听力练习和普通话输入材料。 | 语言学习 | 普通话、听力、学习 | [爱翻墙](https://ifanqiang.com/youtube/mandarin-corner-youtube) |
 | [Dashu Mandarin](https://www.youtube.com/@DashuMandarin) | 普通话学习频道，提供慢速对话、真实聊天、学习者访谈和多口音中文听力材料。 | 语言学习 | 普通话、听力、对话 | [爱翻墙](https://ifanqiang.com/youtube/dashu-mandarin-youtube) |

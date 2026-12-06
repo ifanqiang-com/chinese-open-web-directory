@@ -1,0 +1,72 @@
+[
+  {
+    "type": "site",
+    "action": "archive",
+    "id": "luminarypodcasts-com",
+    "reason": "原网站连续两轮无法解析；权威 DNS 与独立解析器确认 A/AAAA 无地址，官方公告确认原独立 App 已于 2026-09-30 停用。归档原网站入口，不表示其播客网络或 Apple/Spotify 上的节目停止运营。",
+    "evidence": [
+      "https://try.luminarypodcasts.com/",
+      "https://podcasts.apple.com/us/channel/luminary/id6442463604"
+    ]
+  },
+  {
+    "type": "youtube-channel",
+    "action": "update",
+    "id": "funscience-youtube",
+    "fields": {
+      "name": "芳斯塔芙Fun Stuff"
+    },
+    "reason": "同一官方频道 ID 的页面标题已更新，名称同步；简介、分类、标签及中文语言元数据仍匹配。",
+    "evidence": [
+      "https://www.youtube.com/channel/UClLEMac0ZjZCsVOTiaBtJBg"
+    ]
+  },
+  {
+    "type": "site",
+    "action": "update",
+    "id": "osf-io-preprints-psyarxiv",
+    "fields": {
+      "url": "https://www.psyarxiv.org/",
+      "source_url": "https://www.psyarxiv.org/",
+      "description": "由心理科学改进学会（SIPS）维护的心理学预印本平台，可按主题检索和阅读研究论文；2026 年 12 月迁至 Knowledge Futures 支持的新平台。预印本不等同于经过同行评审的定稿。"
+    },
+    "reason": "原 OSF 入口两次 301 到新官方站点，canonical 与 12 月 4 日官方迁移公告一致；名称、分类、标签和语言仍准确。",
+    "evidence": [
+      "https://osf.io/preprints/psyarxiv",
+      "https://www.psyarxiv.org/",
+      "https://www.psyarxiv.org/news"
+    ]
+  },
+  {
+    "type": "site",
+    "action": "add",
+    "id": "zh-d2l-ai",
+    "fields": {
+      "id": "zh-d2l-ai",
+      "name": "动手学深度学习",
+      "url": "https://zh.d2l.ai/",
+      "category": "开发者资源",
+      "description": "面向中文读者的开源深度学习教材，将数学讲解、可运行代码和讨论结合起来，涵盖基础知识、神经网络与模型训练，适合按章节自学和课程配套练习。",
+      "tags": [
+        "深度学习",
+        "机器学习",
+        "中文教材",
+        "开源"
+      ],
+      "language": "zh",
+      "has_app": false,
+      "status": "active",
+      "visible": true,
+      "featured": false,
+      "priority": 200,
+      "added_at": "2026-12-06",
+      "source_url": "https://github.com/d2l-ai/d2l-zh"
+    },
+    "evidence": [
+      "https://zh.d2l.ai/",
+      "https://github.com/d2l-ai/d2l-zh",
+      "https://d2l.ai/chapter_preface/index.html"
+    ],
+    "reason": "中文首页与前言公开可读；官方仓库始于 2017 年并双向链接，官方前言明确 AWS 支持，未发现排除类别证据；全状态库无重复域名或 ID。"
+  }
+]

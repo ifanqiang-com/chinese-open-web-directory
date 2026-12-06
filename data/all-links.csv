@@ -342,7 +342,7 @@ unpaywall-org,site,Unpaywall,https://unpaywall.org/,academic-research,学术研�
 openaire-eu,site,OpenAIRE,https://www.openaire.eu/,academic-research,学术研究,欧洲开放科学基础设施，提供项目、论文、数据集、机构和资助关系发现。核心提供论文、作者、数据集、实验记录或学术出版信息检索。,开放科学 | 欧洲 | 研究,false,2026-06-09
 openreview-net,site,OpenReview,https://openreview.net/,academic-research,学术研究,开放同行评审平台，提供会议投稿、评审、讨论、论文和作者资料。核心提供论文、作者、数据集、实验记录或学术出版信息检索。,同行评审 | 会议 | 论文,false,2026-06-09
 dimensions-ai,site,Dimensions,https://www.dimensions.ai/,academic-research,学术研究,研究信息平台，提供论文、资助、专利、临床试验和引用分析入口。核心提供论文、作者、数据集、实验记录或学术出版信息检索。,研究分析 | 论文 | 资助,false,2026-06-09
-osf-io-preprints-psyarxiv,site,PsyArXiv,https://osf.io/preprints/psyarxiv,academic-research,学术研究,心理学预印本平台，提供心理学研究早期论文和开放科学资料。核心提供论文、作者、数据集、实验记录或学术出版信息检索。,心理学 | 预印本 | 论文,false,2026-06-09
+osf-io-preprints-psyarxiv,site,PsyArXiv,https://www.psyarxiv.org/,academic-research,学术研究,由心理科学改进学会（SIPS）维护的心理学预印本平台，可按主题检索和阅读研究论文；2026 年 12 月迁至 Knowledge Futures 支持的新平台。预印本不等同于经过同行评审的定稿。,心理学 | 预印本 | 论文,false,2026-06-09
 osf-io-preprints-socarxiv,site,SocArXiv,https://osf.io/preprints/socarxiv,academic-research,学术研究,社会科学预印本平台，提供社会学、政治学、传播和相关领域早期论文。核心提供论文、作者、数据集、实验记录或学术出版信息检索。,社科 | 预印本 | 论文,false,2026-06-09
 eartharxiv-org,site,EarthArXiv,https://eartharxiv.org/,academic-research,学术研究,地球科学预印本平台，提供地质、气候、海洋和环境科学早期论文。核心提供论文、作者、数据集、实验记录或学术出版信息检索。,地球科学 | 预印本 | 论文,false,2026-06-09
 huggingface-co-papers,site,Hugging Face Papers,https://huggingface.co/papers,academic-research,学术研究,Hugging Face 论文发现入口，聚合机器学习论文、社区讨论、代码模型链接和每日热门研究。核心提供论文、作者、数据集、实验记录或学术出版信息检索。,论文发现 | 机器学习 | AI,false,2026-06-09
@@ -609,6 +609,7 @@ oi-wiki-org,site,OI Wiki,https://oi-wiki.org/,developer-resources,开发者资�
 tldr-sh,site,tldr pages,https://tldr.sh/,developer-resources,开发者资源,社区维护的命令行速查手册，用简短示例说明 Linux、macOS、Windows 等常用工具的用法，提供简体中文等多语言页面、网页阅读和命令行客户端。,命令行 | 速查手册 | 中文资料 | 开源,false,2026-11-11
 exercism-org,site,Exercism,https://exercism.org/,developer-resources,开发者资源,免费编程练习与代码辅导平台，提供 Python、JavaScript、Rust 等语言练习、自动反馈和社区导师指导。适合希望通过实践巩固编程能力的读者；提交练习需要注册，学习资料以英文为主。,编程练习 | 开源 | 代码辅导,false,2026-11-30
 visualgo-net-zh,site,VisuAlgo 中文版,https://visualgo.net/zh,developer-resources,开发者资源,通过交互动画学习数据结构与算法，提供排序、链表、树和图算法的中文讲解，可自行输入数据观察执行步骤。适合编程入门、课程复习与教学演示；部分训练功能需要账户。,算法 | 数据结构 | 可视化 | 中文学习,false,2026-12-03
+zh-d2l-ai,site,动手学深度学习,https://zh.d2l.ai/,developer-resources,开发者资源,面向中文读者的开源深度学习教材，将数学讲解、可运行代码和讨论结合起来，涵盖基础知识、神经网络与模型训练，适合按章节自学和课程配套练习。,深度学习 | 机器学习 | 中文教材 | 开源,false,2026-12-06
 hello-algo-com,site,Hello 算法,https://www.hello-algo.com/,developer-resources,开发者资源,开源的数据结构与算法教程，提供中文图解、多种编程语言示例、在线阅读及练习，适合算法入门与复习。,算法 | 数据结构 | 中文 | 开源,false,2026-11-02
 zh-javascript-info,site,现代 JavaScript 教程,https://zh.javascript.info/,developer-resources,开发者资源,现代 JavaScript 教程的中文版本，系统讲解语言基础、对象、异步编程、浏览器 DOM 与事件，并提供配套习题。,JavaScript | 中文 | 教程 | 前端,false,2026-11-02
 vostride-com,site,Agent QA,https://vostride.com/,developer-resources,开发者资源,面向 Web 和移动应用的自动化质量保证工具，可用自然语言编写测试，通过 CLI 或 MCP 执行，并保留可审查的步骤、截图和结果证据。,AI | 软件测试 | 自动化 | MCP | 开发者工具,false,2026-10-28
@@ -716,7 +717,6 @@ fyyd-de,site,fyyd,https://fyyd.de/,podcasts-audio,播客与音频,fyyd 的音频
 audio-com,site,Audio.com,https://audio.com/,podcasts-audio,播客与音频,Audio.com 的音频入口，覆盖 音频、托管、创作者 等播客、节目或音频发布场景。,音频 | 托管 | 创作者,false,2026-06-17
 audioboom-com,site,Audioboom,https://audioboom.com/,podcasts-audio,播客与音频,Audioboom 的音频入口，覆盖 播客、托管、广告 等播客、节目或音频发布场景。,播客 | 托管 | 广告,false,2026-06-17
 megaphone-fm,site,Megaphone,https://megaphone.spotify.com/,podcasts-audio,播客与音频,Megaphone 的音频入口，覆盖 播客、托管、广告 等播客、节目或音频发布场景。,播客 | 托管 | 广告,false,2026-06-17
-luminarypodcasts-com,site,Luminary,https://luminarypodcasts.com/,podcasts-audio,播客与音频,Luminary 的音频入口，覆盖 播客、订阅、音频 等播客、节目或音频发布场景。,播客 | 订阅 | 音频,false,2026-06-17
 bbc-co-uk-podcasts,site,BBC Podcasts,https://www.bbc.co.uk/sounds/podcasts,podcasts-audio,播客与音频,BBC Podcasts 的音频入口，覆盖 播客、英国、音频 等播客、节目或音频发布场景。,播客 | 英国 | 音频,false,2026-06-17
 cbc-ca-radio-podcasts,site,CBC Podcasts,https://www.cbc.ca/radio/podcasts,podcasts-audio,播客与音频,CBC Podcasts 的音频入口，覆盖 播客、加拿大、音频 等播客、节目或音频发布场景。,播客 | 加拿大 | 音频,false,2026-06-17
 abc-net-au-listen-podcasts,site,ABC Podcasts,https://www.abc.net.au/listen/podcasts,podcasts-audio,播客与音频,ABC Podcasts 的音频入口，覆盖 播客、澳大利亚、音频 等播客、节目或音频发布场景。,播客 | 澳大利亚 | 音频,false,2026-06-17
@@ -1471,7 +1471,7 @@ liyongle-youtube,youtube-channel,李永乐老师,https://www.youtube.com/@Teache
 chuchushoe-youtube,youtube-channel,啾啾鞋,https://www.youtube.com/@chuchushoeTW,youtube-knowledge-education,知识教育,台湾知识型创作者，内容涵盖科学冷知识、心理学、社会现象和书籍概念整理。,知识 | 科学 | 心理,true,2026-06-09
 cheap-history-youtube,youtube-channel,Cheap,https://www.youtube.com/channel/UCGGrblndNzi86WY5lJkQJiA,youtube-knowledge-education,知识教育,台湾历史和交通议题频道，用大众化叙事讲历史故事、城市规划和公共交通议题。,历史 | 交通 | 台湾,false,2026-06-09
 x-investigations-youtube,youtube-channel,X 调查,https://www.youtube.com/channel/UCOyshL6rKK1GqwoEfy_ehBg,youtube-knowledge-education,知识教育,案件和社会事件叙事频道，整理真实事件、人物背景、时间线和相关公开资料。,案件 | 叙事 | 资料,false,2026-06-09
-funscience-youtube,youtube-channel,芳斯塔芙,https://www.youtube.com/channel/UClLEMac0ZjZCsVOTiaBtJBg,youtube-knowledge-education,知识教育,科普内容频道，使用动画和实验解释科学概念、自然现象、人体知识和生活问题。,科普 | 动画 | 自然,false,2026-06-09
+funscience-youtube,youtube-channel,芳斯塔芙Fun Stuff,https://www.youtube.com/channel/UClLEMac0ZjZCsVOTiaBtJBg,youtube-knowledge-education,知识教育,科普内容频道，使用动画和实验解释科学概念、自然现象、人体知识和生活问题。,科普 | 动画 | 自然,false,2026-06-09
 vincentbook-youtube,youtube-channel,文森说书,https://www.youtube.com/channel/UCPgGtH2PxZ9xR0ehzQ27FHw,youtube-knowledge-education,知识教育,读书和知识整理频道，围绕商业、心理、社会科学和个人成长类书籍做结构化讲解。,读书 | 知识 | 心理,false,2026-06-09
 aottergirls-youtube,youtube-channel,电獭少女,https://www.youtube.com/@aottergirls,youtube-tech-digital,科技与数码,台湾数码科技频道，提供手机、电脑、应用、AI 工具和消费电子新品体验。,数码 | 手机 | AI,true,2026-06-09
 3c-tim-youtube,youtube-channel,3C Tim哥生活日常,https://www.youtube.com/@3CTim,youtube-tech-digital,科技与数码,台湾 3C 频道，重点是手机、配件、Apple 生态、消费电子和实用购买建议。,3C | 手机 | Apple,false,2026-06-09
