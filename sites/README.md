@@ -15,7 +15,7 @@
 | [百科与开放资料](encyclopedia-open-data.md) | 71 |
 | [学术研究](academic-research.md) | 87 |
 | [财经与数据](finance-data.md) | 79 |
-| [应用与下载](apps-downloads.md) | 71 |
+| [应用与下载](apps-downloads.md) | 72 |
 | [开发者资源](developer-resources.md) | 156 |
 | [生活出行](life-travel.md) | 106 |
 | [隐私安全](privacy-security.md) | 78 |

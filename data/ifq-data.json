@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-06T10:07:01.940Z",
+  "generatedAt": "2026-12-10T08:04:45.380Z",
   "source": "production-database",
   "siteUrl": "https://ifanqiang.com",
   "production": {
-    "sitesTotal": 1527,
-    "sitesPublic": 1443,
+    "sitesTotal": 1528,
+    "sitesPublic": 1444,
     "youtubeTotal": 69,
     "youtubePublic": 67,
     "profileTableAvailable": false
@@ -14,14 +14,14 @@
     "siteUrlOverrideIds": []
   },
   "counts": {
-    "sites": 1443,
+    "sites": 1444,
     "youtubeChannels": 67,
     "categories": 25,
-    "allLinks": 1510,
+    "allLinks": 1511,
     "topics": 30,
     "topicResolvedItems": 1688,
     "sitesWithProfile": 0,
-    "markdownFiles": 1568
+    "markdownFiles": 1569
   },
   "categories": [
     {
@@ -10735,6 +10735,30 @@
       "priority": 74,
       "addedAt": "2026-06-17",
       "sourceUrl": "https://krita.org/",
+      "profilePublishedAt": null
+    },
+    {
+      "uid": "vgift-us",
+      "id": "vgift-us",
+      "type": "site",
+      "name": "VGift.us",
+      "description": "电子贺卡与动态信封工具，提供简体中文界面和图文家书示例，适合节日祝福、亲友问候等场景；收件人可通过链接打开贺卡。",
+      "url": "https://vgift.us/",
+      "category": "apps-downloads",
+      "categoryName": "应用与下载",
+      "tags": [
+        "电子贺卡",
+        "在线工具",
+        "节日祝福",
+        "中文界面"
+      ],
+      "language": "multi",
+      "hasApp": false,
+      "status": "active",
+      "featured": false,
+      "priority": 200,
+      "addedAt": "2026-12-10",
+      "sourceUrl": "https://vgift.us/fmQMpw9RqA/",
       "profilePublishedAt": null
     },
     {
