@@ -455,6 +455,7 @@ https://joplinapp.org/
 https://apps.ankiweb.net/
 https://qgis.org/
 https://krita.org/
+https://vgift.us/
 https://doc2x.noedgeai.com/
 https://github.com
 https://about.gitlab.com/

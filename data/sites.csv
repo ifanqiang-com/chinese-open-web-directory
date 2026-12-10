@@ -456,6 +456,7 @@ joplinapp-org,site,Joplin,https://joplinapp.org/,apps-downloads,应用与下载,
 apps-ankiweb-net,site,Anki,https://apps.ankiweb.net/,apps-downloads,应用与下载,Anki 的应用入口，提供 记忆、学习、开源 相关的软件主页、下载或应用发现服务。,记忆 | 学习 | 开源,multi,true,active,false,72,2026-06-17,https://apps.ankiweb.net/
 qgis-org,site,QGIS,https://qgis.org/,apps-downloads,应用与下载,QGIS 的应用入口，提供 地图、GIS、开源 相关的软件主页、下载或应用发现服务。,地图 | GIS | 开源,multi,true,active,false,73,2026-06-17,https://qgis.org/
 krita-org,site,Krita,https://krita.org/,apps-downloads,应用与下载,Krita 的应用入口，提供 绘画、开源、设计 相关的软件主页、下载或应用发现服务。,绘画 | 开源 | 设计,multi,true,active,false,74,2026-06-17,https://krita.org/
+vgift-us,site,VGift.us,https://vgift.us/,apps-downloads,应用与下载,电子贺卡与动态信封工具，提供简体中文界面和图文家书示例，适合节日祝福、亲友问候等场景；收件人可通过链接打开贺卡。,电子贺卡 | 在线工具 | 节日祝福 | 中文界面,multi,false,active,false,200,2026-12-10,https://vgift.us/fmQMpw9RqA/
 doc2x-noedgeai-com,site,Doc2X,https://doc2x.noedgeai.com/,apps-downloads,应用与下载,面向 PDF、扫描件和图片的文档解析与翻译工具，可识别公式、表格和版面，并导出 Word、Markdown、LaTeX 等格式。,AI | OCR | 文档 | 格式转换 | 翻译,zh,false,active,false,9999,2026-10-28,https://doc2x.noedgeai.com/
 github-com,site,GitHub,https://github.com,developer-resources,开发者资源,代码托管和协作开发平台。核心提供开发文档、代码协作、技术标准或工程工具。,代码 | 开发 | Git,multi,true,active,true,1,2026-06-08,https://github.com
 gitlab-com,site,GitLab,https://about.gitlab.com/,developer-resources,开发者资源,代码托管、CI/CD 和 DevOps 平台。核心提供开发文档、代码协作、技术标准或工程工具。,代码 | DevOps | Git,multi,true,active,false,2,2026-06-08,https://about.gitlab.com/

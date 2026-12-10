@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-06T10:07:01.940Z",
+  "generatedAt": "2026-12-10T08:04:45.380Z",
   "source": "production-database",
   "siteUrl": "https://ifanqiang.com",
   "production": {
-    "sitesTotal": 1527,
-    "sitesPublic": 1443,
+    "sitesTotal": 1528,
+    "sitesPublic": 1444,
     "youtubeTotal": 69,
     "youtubePublic": 67,
     "profileTableAvailable": false
@@ -14,13 +14,13 @@
     "siteUrlOverrideIds": []
   },
   "counts": {
-    "sites": 1443,
+    "sites": 1444,
     "youtubeChannels": 67,
     "categories": 25,
-    "allLinks": 1510,
+    "allLinks": 1511,
     "topics": 30,
     "topicResolvedItems": 1688,
     "sitesWithProfile": 0,
-    "markdownFiles": 1568
+    "markdownFiles": 1569
   }
 }

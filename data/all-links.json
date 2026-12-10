@@ -10511,6 +10511,30 @@
     "profilePublishedAt": null
   },
   {
+    "uid": "vgift-us",
+    "id": "vgift-us",
+    "type": "site",
+    "name": "VGift.us",
+    "description": "电子贺卡与动态信封工具，提供简体中文界面和图文家书示例，适合节日祝福、亲友问候等场景；收件人可通过链接打开贺卡。",
+    "url": "https://vgift.us/",
+    "category": "apps-downloads",
+    "categoryName": "应用与下载",
+    "tags": [
+      "电子贺卡",
+      "在线工具",
+      "节日祝福",
+      "中文界面"
+    ],
+    "language": "multi",
+    "hasApp": false,
+    "status": "active",
+    "featured": false,
+    "priority": 200,
+    "addedAt": "2026-12-10",
+    "sourceUrl": "https://vgift.us/fmQMpw9RqA/",
+    "profilePublishedAt": null
+  },
+  {
     "uid": "doc2x-noedgeai-com",
     "id": "doc2x-noedgeai-com",
     "type": "site",
