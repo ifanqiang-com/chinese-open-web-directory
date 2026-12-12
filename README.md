@@ -67,6 +67,7 @@ Chinese Open Web Directory
 - [data/all-links.json](data/all-links.json)
 - [data/all-links.csv](data/all-links.csv)
 - [data/urls.txt](data/urls.txt)
+- [网站图标、来源与构建时用法](logos/README.md)
 - [schema/site.schema.json](schema/site.schema.json)
 - [schema/youtube-channel.schema.json](schema/youtube-channel.schema.json)
 
@@ -209,7 +210,7 @@ npm run validate
 
 ## 许可证
 
-MIT。见 [LICENSE](LICENSE)。
+MIT。见 [LICENSE](LICENSE)。第三方网站标志和商标另见[图标权利说明](logos/README.md#权利说明)。
 
 ## 相关链接
 
