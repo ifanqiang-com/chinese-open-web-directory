@@ -199,6 +199,7 @@ https://www.aldaily.com/
 https://lithub.com/
 https://electricliterature.com/
 https://themillions.com/
+https://blog.lynxflow.co/
 https://xiaodouji.com/
 https://www.bbc.com/news
 https://www.reuters.com
@@ -1364,6 +1365,7 @@ https://ycharts.com/
 https://www.tikr.com/
 https://quartr.com/
 https://openbb.co/
+https://ai.researches.cn/
 https://www.privacyguides.org
 https://proton.me/mail
 https://mailbox.org/en/

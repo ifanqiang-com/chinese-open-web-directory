@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-10T08:04:45.380Z",
+  "generatedAt": "2026-12-30T08:10:04.794Z",
   "source": "production-database",
   "siteUrl": "https://ifanqiang.com",
   "production": {
-    "sitesTotal": 1528,
-    "sitesPublic": 1444,
+    "sitesTotal": 1530,
+    "sitesPublic": 1446,
     "youtubeTotal": 69,
     "youtubePublic": 67,
     "profileTableAvailable": false
@@ -14,14 +14,14 @@
     "siteUrlOverrideIds": []
   },
   "counts": {
-    "sites": 1444,
+    "sites": 1446,
     "youtubeChannels": 67,
     "categories": 25,
-    "allLinks": 1511,
+    "allLinks": 1513,
     "topics": 30,
     "topicResolvedItems": 1688,
     "sitesWithProfile": 0,
-    "markdownFiles": 1569
+    "markdownFiles": 1571
   },
   "categories": [
     {
@@ -4847,6 +4847,30 @@
       "priority": 87,
       "addedAt": "2026-06-17",
       "sourceUrl": "https://themillions.com/",
+      "profilePublishedAt": null
+    },
+    {
+      "uid": "blog-lynxflow-co",
+      "id": "blog-lynxflow-co",
+      "type": "site",
+      "name": "Lynx 的技术博客",
+      "description": "中英双语技术博客，刊载 AI 工程实践、模型评测、开源工具介绍和排障笔记，提供 RSS 订阅。",
+      "url": "https://blog.lynxflow.co/",
+      "category": "blogs-publishing",
+      "categoryName": "博客与出版",
+      "tags": [
+        "技术博客",
+        "AI 工程",
+        "开源工具",
+        "RSS"
+      ],
+      "language": "multi",
+      "hasApp": false,
+      "status": "active",
+      "featured": false,
+      "priority": 200,
+      "addedAt": "2026-12-30",
+      "sourceUrl": "https://blog.lynxflow.co/categories/deep-research/",
       "profilePublishedAt": null
     },
     {
@@ -31623,6 +31647,30 @@
       "priority": 85,
       "addedAt": "2026-06-17",
       "sourceUrl": "https://openbb.co/",
+      "profilePublishedAt": null
+    },
+    {
+      "uid": "ai-researches-cn",
+      "id": "ai-researches-cn",
+      "type": "site",
+      "name": "AI 投研家园",
+      "description": "中文投研工作台，提供金融数据查询、市场看板和投研技能目录，可查看使用教程和最新观点。部分功能需要登录。",
+      "url": "https://ai.researches.cn/",
+      "category": "finance-data",
+      "categoryName": "财经与数据",
+      "tags": [
+        "投研",
+        "金融数据",
+        "市场看板",
+        "AI 工具"
+      ],
+      "language": "zh",
+      "hasApp": false,
+      "status": "active",
+      "featured": false,
+      "priority": 200,
+      "addedAt": "2026-12-30",
+      "sourceUrl": "https://ai.researches.cn/pages/tutorial-latest-views/",
       "profilePublishedAt": null
     },
     {
